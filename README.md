@@ -1,5 +1,7 @@
 # S6TM Detect air 1
 
+*2026-07-27 - 2026-07-30*
+
 Air module 1 for the detect series with various co2 and mox air sensors
 
 ## IC List
@@ -15,6 +17,11 @@ Air module 1 for the detect series with various co2 and mox air sensors
 - LMC6482 (op amp)
 - SN65HVD230DR (CAN transceiver)
 - LM73100 (+5V input protection)
+
+## Related repositories
+
+- [Galacs/s6tm-detect-cb-1](https://github.com/Galacs/s6tm-detect-cb-1) (S6TM detect board)
+- [Galacs/s6tm-detect-cb-2](https://github.com/Galacs/s6tm-detect-cb-2) (S6TM detect board)
 
 ## Top preview
 
